@@ -1,6 +1,6 @@
 # GitHub 实用工具表
 
-汤汤收藏的 GitHub 工具清单，共 179 个。完整数据见 [github-tools.csv](github-tools.csv)，在线表见腾讯文档（私有）。
+汤汤收藏的 GitHub 工具清单，共 179 个。完整数据见 [github-tools.csv](github-tools.csv)，在线表见腾讯文档（公开查看）：https://docs.qq.com/sheet/DSXFQVHNZc29SYm5X?tab=000001。
 
 | 行号 | 类别 | 名称 | 一句话总结 | 风险 |
 |---|---|---|---|---|
